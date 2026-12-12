@@ -1,0 +1,3 @@
+# Install torch and torchvision together from the official CPU wheel index first.
+numpy>=1.26
+Pillow>=10

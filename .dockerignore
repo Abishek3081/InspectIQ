@@ -1,0 +1,11 @@
+.venv
+.git
+__pycache__
+**/__pycache__
+.ipynb_checkpoints
+artifacts
+data
+notebooks
+tests
+.env
+*.zip
